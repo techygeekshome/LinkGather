@@ -9,7 +9,7 @@
 [![Version](https://img.shields.io/github/v/release/techygeekshome/LinkGather?label=version&color=4c9bff)](https://github.com/techygeekshome/LinkGather/releases)
 [![WordPress](https://img.shields.io/badge/WordPress-5.6%2B-0078d4)](https://wordpress.org/plugins/linkgather/)
 [![License](https://img.shields.io/badge/License-GPL--2.0--or--later-blue)](LICENSE)
-[![Made by TechyGeeksHome](https://img.shields.io/badge/made%20by-TechyGeeksHome-b191f2)](https://techygeekshome.info)
+[![Made by TechyGeeksHome](https://img.shields.io/badge/made%20by-TechyGeeksHome-b191f2)](https://techygeekshome.info/?utm_source=github&utm_medium=referral&utm_campaign=linkgather)
 [![Support on Ko-fi](https://img.shields.io/badge/support-Ko--fi-ff5e5b)](https://ko-fi.com/techygeekshome)
 
 [Features](#-what-it-does) · [Screenshots](#-screenshots) · [Installation](#-installation) · [Source in this repository](#-source-in-this-repository) · [License](#-license)
@@ -51,7 +51,7 @@ LinkGather is a single, self-contained PHP plugin — no build step and no exter
 
 ## 🐛 Support
 
-Found a bug or have a feature request? Use the [WordPress.org support forum](https://wordpress.org/support/plugin/linkgather/) or [get in touch](https://techygeekshome.info/contact/).
+Found a bug or have a feature request? Use the [WordPress.org support forum](https://wordpress.org/support/plugin/linkgather/) or [get in touch](https://techygeekshome.info/contact/?utm_source=github&utm_medium=referral&utm_campaign=linkgather).
 
 ## 📄 License
 
@@ -63,8 +63,8 @@ LinkGather is free software under the **GNU General Public License v2.0 or later
 
 <div align="center">
 
-Made with ❤️ by [**TechyGeeksHome**](https://techygeekshome.info)
+Made with ❤️ by [**TechyGeeksHome**](https://techygeekshome.info/?utm_source=github&utm_medium=referral&utm_campaign=linkgather)
 
-[Website](https://techygeekshome.info) · [YouTube](https://www.youtube.com/channel/UCtEuFj1SMLiuRoucD1hv8dA) · [X](https://x.com/TechyGeeks1) · [Facebook](https://www.facebook.com/techygeeks.home) · [Instagram](https://www.instagram.com/andrewarmstrongtgh/)
+[Website](https://techygeekshome.info/?utm_source=github&utm_medium=referral&utm_campaign=linkgather) · [YouTube](https://www.youtube.com/channel/UCtEuFj1SMLiuRoucD1hv8dA) · [X](https://x.com/TechyGeeks1) · [Facebook](https://www.facebook.com/techygeeks.home) · [Instagram](https://www.instagram.com/andrewarmstrongtgh/)
 
 </div>
